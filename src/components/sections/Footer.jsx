@@ -65,8 +65,8 @@ const Footer = () => {
                         © {new Date().getFullYear()} Founders of <span className="font-bold">Chidambaram.</span>
                     </p>
                     <p className="text-[11px] md:text-xs text-slate-600 font-body uppercase tracking-[0.2em] flex items-center gap-1.5 font-bold">
-                        Handcrafted with
-                        <Heart className="w-4 h-4 text-[#ff4f5e] fill-current" />By 
+                        Developed with
+                        <Heart className="w-4 h-4 text-[#ff4f5e] fill-current" />By
                         <a
                             href="https://www.rpntechworld.com"
                             target="_blank"

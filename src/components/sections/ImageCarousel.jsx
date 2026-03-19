@@ -53,7 +53,7 @@ const ImageCarousel = () => {
                 >
                     Community in Action
                 </motion.div>
-                <motion.h2 
+                <motion.h2
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -72,20 +72,20 @@ const ImageCarousel = () => {
                     transition={{ repeat: Infinity, ease: "linear", duration: 70 }}
                 >
                     {duplicatedImages.map((src, idx) => (
-                        <div 
-                            key={idx} 
+                        <div
+                            key={idx}
                             onClick={() => setSelectedImage(src)}
                             className="relative w-[280px] h-[350px] md:w-[400px] md:h-[500px] bg-slate-100 overflow-hidden rounded-[2rem] cursor-pointer shrink-0 border border-slate-100 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.1)] group/img hover:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.2)] transition-all duration-500"
                         >
-                            <img 
-                                src={src} 
-                                alt={`FOC Gallery ${idx}`} 
-                                className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700" 
+                            <img
+                                src={src}
+                                alt={`FOC Gallery ${idx}`}
+                                className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-700"
                             />
-                            
+
                             {/* Hover Overlay */}
                             <div className="absolute inset-0 bg-black/0 group-hover/img:bg-black/20 transition-colors duration-500 flex items-center justify-center">
-                                <motion.div 
+                                <motion.div
                                     initial={{ opacity: 0, scale: 0.8 }}
                                     whileHover={{ opacity: 1, scale: 1 }}
                                     className="opacity-0 group-hover/img:opacity-100 p-4 rounded-full bg-white/30 backdrop-blur-md shadow-lg text-white transition-all duration-300 transform scale-50 group-hover/img:scale-100 border border-white/40"
@@ -111,7 +111,7 @@ const ImageCarousel = () => {
                         >
                             {/* Close Button */}
                             <div className="absolute top-6 right-6 md:top-10 md:right-10 z-[10000]">
-                                <button 
+                                <button
                                     onClick={(e) => {
                                         e.stopPropagation();
                                         setSelectedImage(null);
@@ -121,7 +121,7 @@ const ImageCarousel = () => {
                                     <X className="w-6 h-6" />
                                 </button>
                             </div>
-                            
+
                             {/* Enlarged Image */}
                             <motion.img
                                 initial={{ scale: 0.9, y: 20 }}
@@ -131,7 +131,7 @@ const ImageCarousel = () => {
                                 src={selectedImage}
                                 alt="Full screen gallery zoom"
                                 className="w-full h-full object-contain drop-shadow-2xl rounded-2xl cursor-default"
-                                onClick={(e) => e.stopPropagation()} 
+                                onClick={(e) => e.stopPropagation()}
                             />
                         </motion.div>
                     )}

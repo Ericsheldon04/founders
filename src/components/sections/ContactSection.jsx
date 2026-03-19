@@ -45,9 +45,8 @@ const ContactSection = () => {
                             <Mail className="w-7 h-7 text-slate-700 group-hover:text-white transition-colors" />
                         </div>
                         <h3 className="text-lg font-black text-slate-900 mb-2 uppercase tracking-wide">Email Us</h3>
-                        <a href="mailto:hello@focchidambaram.com" className="text-slate-500 font-medium group-hover:text-[#ff4f5e] transition-all">hello@focchidambaram.com</a>
+                        <a href="mailto:hello@foundersofchidambaram.com" className="text-slate-500 font-medium group-hover:text-[#ff4f5e] transition-all">hello@foundersofchidambaram.com</a>
                     </motion.div>
-
                     {/* Location */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}

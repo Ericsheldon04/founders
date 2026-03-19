@@ -16,24 +16,23 @@ const About = () => {
             </div>
 
             <div className="container mx-auto px-6 relative z-10">
-                <div className="w-full flex">
                     <motion.div
                         initial={{ opacity: 0, x: -50 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 1.2, ease: "easeOut" }}
-                        className="w-full max-w-5xl text-left"
+                        className="w-full max-w-5xl text-center lg:text-left mx-auto"
                     >
                         <h1 className="text-5xl md:text-6xl lg:text-[5.5rem] font-bold font-heading mb-8 text-white tracking-tighter leading-[1] drop-shadow-2xl">
                             Innovation Begins <br />
                             <span className="italic text-primary-light">Anywhere</span>
                         </h1>
 
-                        <div className="space-y-6 max-w-2xl mb-12">
-                            <p className="text-2xl md:text-3xl text-white font-body font-bold tracking-tight leading-tight">
+                        <div className="space-y-6 max-w-2xl mb-12 mx-auto lg:ml-0">
+                            <p className="text-2xl md:text-3xl text-white font-body font-bold tracking-tight leading-tight text-center lg:text-left">
                                 Building a grassroots entrepreneurship ecosystem in Tier-3 regions
                             </p>
-                            <p className="text-lg md:text-xl text-white/80 font-body font-light italic">
+                            <p className="text-lg md:text-xl text-white/80 font-body font-light italic text-justify px-4 lg:px-0">
                                 Empowering communities through awareness and action.
                             </p>
                         </div>
@@ -48,7 +47,7 @@ const About = () => {
                         </motion.a>
                     </motion.div>
                 </div>
-            </div>
+            
 
             {/* Spinning Circular Text — Corner peek */}
             <motion.div

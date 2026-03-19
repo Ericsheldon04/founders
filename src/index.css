@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --glass-bg: rgba(234, 242, 255, 0.4);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --shadow-glass: 0 8px 32px 0 rgba(234, 242, 255, 0.08);
+    --shadow-neumorphic: 10px 10px 20px #e0e5ec, -10px -10px 20px #ffffff;
+    --shadow-neumorphic-sm: 5px 5px 10px #e0e5ec, -5px -5px 10px #ffffff;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    background-color: #F5F7FA;
+  }
+  
+  body {
+    background-color: #F5F7FA;
+    font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+    color: #3D3D3D;
+    background-image: 
+      radial-gradient(at 100% 0%, rgba(234, 242, 255, 0.08) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(209, 250, 229, 0.08) 0px, transparent 50%);
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-glass);
+  }
+  
+  .neumorphic {
+    background: #F5F7FA;
+    box-shadow: var(--shadow-neumorphic);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+  }
+
+  .neumorphic-pressed {
+    background: #F5F7FA;
+    box-shadow: inset 6px 6px 12px #e0e5ec, inset -6px -6px 12px #ffffff;
+    border-radius: 24px;
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 10px 30px -10px rgba(234, 242, 255, 0.05);
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  }
+
+  .glass-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.65);
+    box-shadow: 0 20px 40px -15px rgba(234, 242, 255, 0.15);
+  }
+  
+  .neon-blue {
+    box-shadow: 0 0 20px rgba(0, 102, 255, 0.15);
+  }
+  
+  .neon-purple {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent bg-300% animate-gradient-flow;
+  }
+
+  .bg-300\% {
+    background-size: 300% 300%;
+  }
+
+  @keyframes gradient-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .animate-gradient-flow {
+    animation: gradient-flow 6s ease infinite;
+  }
+
+  .glass-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .glass-shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.2),
+      transparent
+    );
+    transform: translateX(-100%);
+    animation: shimmer 3s infinite;
+  }
+
+  @keyframes shimmer {
+    100% { transform: translateX(100%); }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full transition-all;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary/40;
+}

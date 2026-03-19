@@ -5,9 +5,9 @@ const Hero = () => {
     const opacity = useTransform(scrollY, [0, 500], [1, 0]);
 
     return (
-        <section id="about" className="relative min-h-screen flex items-center overflow-hidden py-32 bg-accent">
+        <section id="about" className="relative min-h-screen flex items-center overflow-hidden py-32 bg-white">
             <div className="container mx-auto px-6 relative z-10">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
                     <motion.div
                         initial={{ opacity: 0, x: -50 }}
                         whileInView={{ opacity: 1, x: 0 }}
@@ -15,18 +15,18 @@ const Hero = () => {
                         transition={{ duration: 1.2, ease: "easeOut" }}
                         className="text-left"
                     >
-                        <h2 className="text-4xl md:text-6xl font-bold font-heading mb-10 text-slate-800 tracking-tight leading-tight">
-                            About <span className="text-secondary italic">Us</span>
+                        <h2 className="text-4xl md:text-5xl lg:text-7xl font-bold font-heading mb-10 text-slate-900 tracking-tight leading-tight">
+                            About <span className="text-[#ff4f5e] italic">Us</span>
                         </h2>
                         
-                        <div className="space-y-8 text-xl text-slate-600 font-body leading-relaxed font-light">
+                        <div className="space-y-8 text-lg lg:text-xl text-slate-600 font-body leading-relaxed font-light">
                             <p>
-                                FOC is a <strong className="text-slate-800 font-bold">grassroots initiative</strong> founded on a powerful idea — meaningful change can begin anywhere, even in the smallest towns. 
+                                FOC is a <strong className="text-slate-900 font-bold">grassroots initiative</strong> founded on a powerful idea — meaningful change can begin anywhere, even in the smallest towns. 
                             </p>
                             <p>
                                 We unite people, ideas, and action to address real-world challenges, raise awareness, and demonstrate that impactful innovation isn't limited to big cities. 
                             </p>
-                            <p className="border-l-4 border-primary-light pl-8 italic">
+                            <p className="border-l-4 border-[#ff4f5e] pl-8 italic text-slate-700 bg-slate-50 py-5 pr-6 rounded-r-2xl shadow-sm">
                                 Rooted in Chidambaram and driven by purpose, our mission is to collaborate, build, and create lasting change that reaches far beyond boundaries.
                             </p>
                         </div>
@@ -37,17 +37,19 @@ const Hero = () => {
                         whileInView={{ opacity: 1, scale: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 1.5, ease: "easeOut" }}
-                        className="relative hidden lg:flex justify-center items-center"
+                        className="relative hidden lg:flex justify-center lg:justify-end items-center"
                     >
-                        <div className="relative neumorphic p-4 rounded-[4rem] overflow-hidden group border-white/40 shadow-2xl w-full max-w-[600px]">
-                            <div className="w-full h-[500px] sm:h-[650px] rounded-[3.5rem] bg-white flex items-center justify-center p-16 overflow-hidden group-hover:scale-[1.02] transition-transform duration-1000">
+                        <div className="relative w-full max-w-[420px] group">
+                            {/* Subtle background glow */}
+                            <div className="absolute inset-0 bg-gradient-to-tr from-slate-100 to-white rounded-full scale-[1.1] blur-[30px] opacity-70 mix-blend-multiply"></div>
+                            
+                            <div className="relative bg-white aspect-square rounded-[3rem] shadow-[0_20px_60px_-15px_rgba(0,0,0,0.05)] border border-slate-100/60 flex items-center justify-center p-14 group-hover:shadow-[0_30px_70px_-15px_rgba(0,0,0,0.08)] transition-all duration-700">
                                 <img 
                                     src="/FOC Logo.png" 
                                     alt="Founders of Chidambaram"
-                                    className="w-full h-full object-contain drop-shadow-lg"
+                                    className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.06)] group-hover:scale-105 transition-transform duration-700"
                                 />
                             </div>
-                            <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 to-transparent pointer-events-none rounded-[4rem]" />
                         </div>
                     </motion.div>
                 </div>

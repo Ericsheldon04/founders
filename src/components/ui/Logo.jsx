@@ -4,9 +4,9 @@ const Logo = ({ className = "w-12 h-12", showText = true }) => {
   return (
     <div className={`relative flex items-center gap-4 ${className}`}>
       <motion.div 
-        whileHover={{ rotate: 180 }}
+        whileHover={{ rotate: 360 }}
         transition={{ duration: 1, ease: "easeInOut" }}
-        className="relative w-full h-full"
+        className="relative w-full h-full origin-center"
       >
         <svg viewBox="0 0 100 100" className="w-full h-full">
           <defs>

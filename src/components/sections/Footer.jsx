@@ -5,77 +5,78 @@ import Logo from '../ui/Logo';
 
 const Footer = () => {
     const socialLinks = [
-        { icon: Instagram, href: "#", label: "Instagram" },
-        { icon: Linkedin, href: "#", label: "LinkedIn" },
-        { icon: Twitter, href: "#", label: "Twitter" },
-        { icon: MessageCircle, href: "#", label: "WhatsApp" }
+        { icon: Instagram, href: "https://www.instagram.com/foundersofchidambaram?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==", label: "Instagram" },
+        { icon: Linkedin, href: "https://www.linkedin.com/company/founders-of-chidambaram/", label: "LinkedIn" },
+        // { icon: Twitter, href: "https://x.com/FOC_Chidambaram", label: "Twitter" },
+        { icon: MessageCircle, href: "https://wa.me/+917339156419", label: "WhatsApp" }
     ];
 
     return (
-        <footer id="contact" className="py-24 relative overflow-hidden bg-accent border-t border-primary/10">
-            <div className="container mx-auto px-6 relative z-10 flex flex-col lg:flex-row justify-between gap-20 items-start">
-                <div className="space-y-12">
-                     <div className="flex flex-col items-start gap-4">
-                        <Logo className="w-24 h-24 mb-6" showText={false} />
-                        <h2 className="text-2xl font-black font-heading tracking-tight uppercase text-slate-900 leading-none">
-                            Founders of <span className="text-primary italic">Chidambaram</span>
-                        </h2>
-                        <p className="text-lg text-slate-500 font-body italic max-w-sm">
-                            Building a future where innovation and entrepreneurship have no geographical boundaries.
-                        </p>
+        <footer id="footer" className="py-16 relative overflow-hidden bg-gradient-to-r from-red-50 via-slate-100 to-white border-t-2 border-slate-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)]">
+            <div className="container mx-auto px-6 relative z-10 grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8 items-center">
+
+                {/* Left Side: Description */}
+                <div className="flex flex-col items-center md:items-start text-center md:text-left gap-4">
+                    <h2 className="text-3xl lg:text-4xl font-black font-heading tracking-tight uppercase text-slate-900 leading-[1.1]">
+                        Founders of <br className="hidden lg:block" /><span className="text-[#ff4f5e] italic">Chidambaram</span>
+                    </h2>
+                    <p className="text-base lg:text-lg text-slate-700 font-body font-medium italic max-w-sm">
+                        Building a future where innovation and entrepreneurship have no geographical boundaries.
+                    </p>
+                </div>
+
+                {/* Center Side: Quick Links */}
+                <div className="flex flex-col md:w-max md:mx-auto">
+                    <h3 className="text-sm font-black uppercase tracking-[0.4em] text-slate-800 mb-8 text-left">Quick Links</h3>
+                    <div className="flex flex-col items-start space-y-4">
+                        <a href="#home" className="text-[14px] font-bold text-slate-600 hover:text-[#ff4f5e] transition-colors uppercase tracking-wider">home</a>
+                        <a href="#about" className="text-[14px] font-bold text-slate-600 hover:text-[#ff4f5e] transition-colors uppercase tracking-wider">about</a>
+                        <a href="#gallery" className="text-[14px] font-bold text-slate-600 hover:text-[#ff4f5e] transition-colors uppercase tracking-wider">gallery</a>
+                        <a href="#contact" className="text-[14px] font-bold text-slate-600 hover:text-[#ff4f5e] transition-colors uppercase tracking-wider">contact</a>
                     </div>
                 </div>
 
-                <div className="space-y-12">
-                    <h3 className="text-sm font-bold uppercase tracking-[0.2em] text-slate-900">Contact Info</h3>
-                    <div className="space-y-8">
-                         <div className="flex items-center gap-6 group">
-                            <div className="w-12 h-12 rounded-2xl glass border-slate-200 flex items-center justify-center p-3 group-hover:bg-primary transition-all duration-300 group-hover:shadow-lg shadow-sm">
-                                <Mail className="w-6 h-6 text-primary group-hover:text-white" />
-                            </div>
-                            <p className="text-lg text-slate-500 group-hover:text-slate-900 transition-colors">hello@focchidambaram.com</p>
-                         </div>
-                         <div className="flex items-center gap-6 group">
-                            <div className="w-12 h-12 rounded-2xl glass border-slate-200 flex items-center justify-center p-3 group-hover:bg-secondary transition-all duration-300 group-hover:shadow-lg shadow-sm">
-                                <MapPin className="w-6 h-6 text-secondary group-hover:text-white" />
-                            </div>
-                            <p className="text-lg text-slate-500 group-hover:text-slate-900 transition-colors">Chidambaram, Tamil Nadu, IN</p>
-                         </div>
-                         <div className="flex items-center gap-6 group">
-                            <div className="w-12 h-12 rounded-2xl glass border-slate-200 flex items-center justify-center p-3 group-hover:bg-accent transition-all duration-300 group-hover:shadow-lg shadow-sm">
-                                <Phone className="w-6 h-6 text-accent group-hover:text-white" />
-                            </div>
-                            <p className="text-lg text-slate-500 group-hover:text-slate-900 transition-colors">+91 98765 43210</p>
-                         </div>
-                    </div>
+                {/* Right Side: Big Logo */}
+                <div className="flex justify-center md:justify-end">
+                    <Logo className="w-32 h-32 lg:w-48 lg:h-48 drop-shadow-xl" showText={false} />
                 </div>
             </div>
 
-            <div className="container mx-auto px-6 mt-32 pt-16 border-t border-slate-100 flex flex-col md:flex-row items-center justify-between gap-12 text-center md:text-left">
-                 <div className="flex items-center gap-12 order-2 md:order-1">
+            {/* Bottom Bar: Socials & Copyright */}
+            <div className="container mx-auto px-6 mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div className="flex items-center gap-8 order-2 md:order-1">
                     {socialLinks.map((link, idx) => (
-                         <motion.a
+                        <motion.a
                             key={idx}
                             href={link.href}
                             target="_blank"
                             rel="noopener noreferrer"
-                            whileHover={{ y: -5, color: '#0066FF' }}
-                            className="text-slate-400 transition-all font-bold"
+                            whileHover={{ y: -4, scale: 1.15 }}
+                            className="text-slate-600 hover:text-[#ff4f5e] transition-all"
                             aria-label={link.label}
-                         >
-                            <link.icon className="w-8 h-8" />
-                         </motion.a>
+                        >
+                            <link.icon className="w-6 h-6 drop-shadow-sm" />
+                        </motion.a>
                     ))}
-                 </div>
-                 
-                 <div className="flex flex-col items-center md:items-end gap-2 order-1 md:order-2">
-                    <p className="text-slate-400 font-body tracking-widest text-sm italic uppercase">
-                        © 2026 Founders of <span className="text-slate-900 font-bold">Chidambaram.</span>
+                </div>
+
+                <div className="flex flex-col items-center md:items-end gap-2 order-1 md:order-2">
+                    <p className="text-slate-800 font-body tracking-widest text-xs md:text-sm italic uppercase">
+                        © {new Date().getFullYear()} Founders of <span className="font-bold">Chidambaram.</span>
                     </p>
-                    <p className="text-[10px] text-slate-300 font-body uppercase tracking-[0.3em] flex items-center gap-2">
-                        Handcrafted with <Heart className="w-3 h-3 text-red-500/50" /> by Antigravity Studio
+                    <p className="text-[11px] md:text-xs text-slate-600 font-body uppercase tracking-[0.2em] flex items-center gap-1.5 font-bold">
+                        Handcrafted with
+                        <Heart className="w-4 h-4 text-[#ff4f5e] fill-current" />By 
+                        <a
+                            href="https://www.rpntechworld.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-black transition-colors"
+                        >
+                            RPN Tech World
+                        </a>
                     </p>
-                 </div>
+                </div>
             </div>
         </footer>
     );

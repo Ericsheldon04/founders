@@ -3,6 +3,7 @@ import Hero from '../components/sections/Hero';
 import About from '../components/sections/About';
 import VisionMission from '../components/sections/VisionMission';
 import ImageCarousel from '../components/sections/ImageCarousel';
+import ContactSection from '../components/sections/ContactSection';
 
 const Home = () => {
   const { scrollYProgress } = useScroll();
@@ -46,6 +47,7 @@ const Home = () => {
                 <Hero />
                 <VisionMission />
                 <ImageCarousel />
+                <ContactSection />
             </div>
         </main>
     </div>

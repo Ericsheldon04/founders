@@ -12,7 +12,7 @@ const CircularText = ({
   return (
     <div className={`relative flex items-center justify-center ${className} w-full h-full`}>
       <motion.div
-        animate={{ rotate: 360 }}
+        animate={{ rotate: [0, -360] }}
         transition={{ duration: spinSpeed, repeat: Infinity, ease: "linear" }}
         className="w-full h-full relative flex items-center justify-center"
       >
